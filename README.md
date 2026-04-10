@@ -3,7 +3,7 @@
 <!-- foto inicial -->
 
 ### 🙋‍♂️ Sobre mim
-Atualmente, sou estudante do SESI-SENAI, cursando Desenvolvimento de Sistemas. Tenho interesse em programação, tecnologia e tudo que envolva soluções criativas e eficientes.
+Atualmente, sou estudante do SESI e ex-aluno do SENAI, onde cursei Desenvolvimento de Sistemas. Tenho interesse em programação, tecnologia e tudo que envolva soluções criativas e eficientes. Além disso, estou cursando faculdade de Análise e Desenvolvimento de Sistemas, buscando aprofundar ainda mais meus conhecimentos na área.
 
 No meu tempo livre, gosto de explorar jogos no PC, uma atividade que despertou ainda mais meu interesse pelo funcionamento de softwares e pelo desenvolvimento de sistemas interativos.
 
